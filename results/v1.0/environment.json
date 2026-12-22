@@ -1,0 +1,39 @@
+{
+  "version": "V1.0",
+  "started_at": "2026-12-22T03:15:14+08:00",
+  "os": "Windows",
+  "os_version": "10.0.26300",
+  "arch": "AMD64",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13980HX",
+  "logical_cpus": 32,
+  "memory_bytes": 33959723008,
+  "python": "3.12.4",
+  "gcc": "gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+  "cmake": "cmake version 4.3.2",
+  "ninja": "1.13.2",
+  "compiler_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off"
+  ],
+  "kernel": "spmv_csr",
+  "precision": "FP32",
+  "threads": 1,
+  "timer": "QueryPerformanceCounter",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "7955b2c08381d9ee8f0a1a73570982d504b50c45c0101ba7408a024953e786fd",
+    "src/sequential.c": "c97f0517c5000b2e93df39defc8dc173587a8e79243d5d8111be2a3a057a84fa",
+    "src/csr_input.c": "706e2a6b80c85b46b9147213576ce666ac2c0bbd9abf45c4dda6dde4da021054",
+    "src/benchmark.c": "962c09331739d8118e7eb4db4fb9ac3a6dd01bd3c8199efb71d6a4d2ae377240",
+    "include/sequential.h": "94af1a62da64be4794634d29df6bc371b7e251c3551a9cccde455eb765ce9349",
+    "include/csr_input.h": "69ed54679cf0a84f97e67442de7f1889d396520d2354013c836322190b26735d",
+    "scripts/run_baseline.py": "d6100bcfc432f0d55dba8f6257f3d59a13deb48c4b7648a7e95f31aa2aa39f45",
+    "test/test_kernel.c": "f301707cdb7623cf91c329b8d0bda4307d32f90675e8cd9577b87e64ecbc65bc",
+    "test/test_input.c": "370fea4dba399cd52a4590828514564de5960e6ded90013fe1c35e47ee04a474"
+  },
+  "logical_cpu": 2
+}
