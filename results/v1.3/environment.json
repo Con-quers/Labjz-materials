@@ -1,0 +1,518 @@
+{
+  "version": "V1.3",
+  "started_at": "2026-12-30T01:23:00+08:00",
+  "os": "Windows",
+  "os_version": "10.0.26300",
+  "arch": "AMD64",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13980HX",
+  "logical_cpus": 32,
+  "memory_bytes": 33959723008,
+  "python": "3.12.4",
+  "gcc": "gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+  "cmake": "cmake version 4.3.2",
+  "ninja": "1.13.2",
+  "compiler_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off"
+  ],
+  "openmp_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "balance_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "simd_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "precision": "FP32",
+  "timer": "QueryPerformanceCounter",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "6efab6f6a1ed2dc2b0bc14fcc0176228e569e5edb08cb7383d5fd1a8518ae99d",
+    "src/sequential.c": "c97f0517c5000b2e93df39defc8dc173587a8e79243d5d8111be2a3a057a84fa",
+    "src/csr_input.c": "4e9f969b133fff4b68c13e27f005e51c538ed9c3283c8fda5c2b5717fa052c19",
+    "src/benchmark.c": "7cba5b250637d0dd233696b5e6777258fd71d108846689eb127b63a4c8430c15",
+    "include/sequential.h": "94af1a62da64be4794634d29df6bc371b7e251c3551a9cccde455eb765ce9349",
+    "include/csr_input.h": "bbada2ed7e2b38c4c1fe0b49f534fb408e3396e64ed07da91448c1b86fc0f8b0",
+    "scripts/run_baseline.py": "6eaa9fe11adfbbff5ec372e30b6a0ae3dec8ae0c8548ef9e7427f4c07fa76a86",
+    "test/test_kernel.c": "f301707cdb7623cf91c329b8d0bda4307d32f90675e8cd9577b87e64ecbc65bc",
+    "test/test_input.c": "9b77da47ba960c37e14705390493cfade8e5cead9120c6b6ef3cc02772a5b280",
+    "test/test_openmp.c": "fe315115b34e45328d1b72abd8867ad06c8ca419ccb0a62c605fcca9e5054750",
+    "src/spmv_omp.c": "f258381f87551aead0e17ca50b3abf777f4dac0cb69eb465c4e4fef7a38b129d",
+    "include/spmv_omp.h": "3e91f4705780295c8f8fe534b1c1d8dadac3ed0779a0aadbb02b1dcf377b1b06",
+    "scripts/run_openmp.py": "c23995c79319e4ef35f8c0c03e3664b5aa12e0432a328f5e46a01a51d9506d81",
+    "src/spmv_balance.c": "bd2e227a6e1f5d0f5b51c18c95f5441c620b98a8b63016a8087d67f04afa6fd7",
+    "include/spmv_balance.h": "cbc46af97f4ff2d5dd05895836053d0b9c655fb28ae8da576f6f3f8f8b621845",
+    "test/test_balance.c": "1ce2090e5a3f64589df0bb6f851fe8236997d90f6d376e5cee54048cfa327afd",
+    "scripts/run_balance.py": "bc14a6a39303685b7b1d8b5a5b830d7da9c058277fe269ee4f923770b7cdbd37",
+    "include/spmv_simd.h": "131fe547498de7b6877f317849a6da1e8cfec4516d9dec3f8c879566c46ccb45",
+    "src/spmv_simd.c": "733b5030447b7f48e26e6c415627d366251620bdaf7e996e2cd9f96e81650f17",
+    "test/test_simd.c": "8e46acf99c8df14a0d4dec1e6cc312deff17fa9d9c58127c754b5d9250a5e305",
+    "scripts/run_simd.py": "fcd1a8109d270906dfc261c3227207e57af7e8a36b0121a32d348555c38f6749"
+  },
+  "cpu_order": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    0
+  ],
+  "runtime": {
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_PROC_BIND": "FALSE",
+    "OMP_THREAD_LIMIT": null,
+    "OMP_WAIT_POLICY": null,
+    "GOMP_SPINCOUNT": null
+  },
+  "openmp_threads": [
+    1,
+    8
+  ],
+  "sizes": [
+    4096,
+    65536,
+    262144
+  ],
+  "widths": [
+    4,
+    16,
+    64
+  ],
+  "rounds": {
+    "4096": [
+      [
+        [
+          1,
+          "serial"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          8,
+          "scalar16"
+        ]
+      ],
+      [
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar16"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "serial"
+        ]
+      ],
+      [
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "serial"
+        ],
+        [
+          8,
+          "scalar16"
+        ],
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar32"
+        ]
+      ],
+      [
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "scalar16"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          1,
+          "serial"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          1,
+          "avx2_32"
+        ]
+      ]
+    ],
+    "65536": [
+      [
+        [
+          1,
+          "serial"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          8,
+          "scalar16"
+        ]
+      ],
+      [
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar16"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "serial"
+        ]
+      ],
+      [
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "serial"
+        ],
+        [
+          8,
+          "scalar16"
+        ],
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar32"
+        ]
+      ],
+      [
+        [
+          8,
+          "avx2_16"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "scalar16"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          1,
+          "serial"
+        ],
+        [
+          1,
+          "avx2_16"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "scalar16"
+        ],
+        [
+          1,
+          "avx2_32"
+        ]
+      ]
+    ],
+    "262144": [
+      [
+        [
+          1,
+          "serial"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "avx2_32"
+        ]
+      ],
+      [
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "serial"
+        ]
+      ],
+      [
+        [
+          1,
+          "avx2_32"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "serial"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          8,
+          "scalar32"
+        ]
+      ],
+      [
+        [
+          8,
+          "scalar32"
+        ],
+        [
+          8,
+          "avx2_32"
+        ],
+        [
+          1,
+          "serial"
+        ],
+        [
+          1,
+          "scalar32"
+        ],
+        [
+          1,
+          "avx2_32"
+        ]
+      ]
+    ]
+  },
+  "avx2_available": true,
+  "binary_instruction_counts": {
+    "vgatherdps": 6,
+    "vpmovzxwd": 3
+  },
+  "avx2_target": "target(avx2) on vector functions only",
+  "reference": "static scalar32 at the same thread count on the same matrix",
+  "csr_gbps": "logical CSR array bytes per second / 1e9, excluding x and y",
+  "packing": "one allocation and conversion per packed process before warmup"
+}
