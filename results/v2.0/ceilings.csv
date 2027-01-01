@@ -1,0 +1,3 @@
+mode,threads,samples,unit,median_rate,mad_rate
+triad,8,27,GB/s,54.002465599099,3.673963130503
+compute,8,27,GFLOP/s,640.810350919074,17.879818905172

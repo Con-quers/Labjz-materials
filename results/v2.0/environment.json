@@ -1,0 +1,205 @@
+{
+  "version": "V2.0",
+  "started_at": "2026-12-31T15:46:50+08:00",
+  "os": "Windows",
+  "os_version": "10.0.26300",
+  "arch": "AMD64",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13980HX",
+  "logical_cpus": 32,
+  "memory_bytes": 33959723008,
+  "python": "3.12.4",
+  "gcc": "gcc (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+  "cmake": "cmake version 4.3.2",
+  "ninja": "1.13.2",
+  "compiler_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off"
+  ],
+  "openmp_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "balance_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "simd_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "reference_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-ffp-contract=off",
+    "-fopenmp"
+  ],
+  "precision": "FP32",
+  "timer": "QueryPerformanceCounter",
+  "source_sha256_lf": {
+    "CMakeLists.txt": "2747c4e0792612ab35c5ed62bbb02833b372b08a36ab6ca35106451ec3d61f7b",
+    "src/sequential.c": "c97f0517c5000b2e93df39defc8dc173587a8e79243d5d8111be2a3a057a84fa",
+    "src/csr_input.c": "4e9f969b133fff4b68c13e27f005e51c538ed9c3283c8fda5c2b5717fa052c19",
+    "src/benchmark.c": "19a5bec306edf451ca049d9d34e831b20a20437f1156b9dffbe1e745843d9366",
+    "include/sequential.h": "94af1a62da64be4794634d29df6bc371b7e251c3551a9cccde455eb765ce9349",
+    "include/csr_input.h": "bbada2ed7e2b38c4c1fe0b49f534fb408e3396e64ed07da91448c1b86fc0f8b0",
+    "scripts/run_baseline.py": "5ad9c34ec59ffae3970fde3ddddd6bd3a72a9d2d2543f26c3d15b746e220ca3f",
+    "test/test_kernel.c": "f301707cdb7623cf91c329b8d0bda4307d32f90675e8cd9577b87e64ecbc65bc",
+    "test/test_input.c": "9b77da47ba960c37e14705390493cfade8e5cead9120c6b6ef3cc02772a5b280",
+    "test/test_openmp.c": "fe315115b34e45328d1b72abd8867ad06c8ca419ccb0a62c605fcca9e5054750",
+    "src/spmv_omp.c": "f258381f87551aead0e17ca50b3abf777f4dac0cb69eb465c4e4fef7a38b129d",
+    "include/spmv_omp.h": "3e91f4705780295c8f8fe534b1c1d8dadac3ed0779a0aadbb02b1dcf377b1b06",
+    "scripts/run_openmp.py": "c23995c79319e4ef35f8c0c03e3664b5aa12e0432a328f5e46a01a51d9506d81",
+    "src/spmv_balance.c": "bd2e227a6e1f5d0f5b51c18c95f5441c620b98a8b63016a8087d67f04afa6fd7",
+    "include/spmv_balance.h": "cbc46af97f4ff2d5dd05895836053d0b9c655fb28ae8da576f6f3f8f8b621845",
+    "test/test_balance.c": "1ce2090e5a3f64589df0bb6f851fe8236997d90f6d376e5cee54048cfa327afd",
+    "scripts/run_balance.py": "bc14a6a39303685b7b1d8b5a5b830d7da9c058277fe269ee4f923770b7cdbd37",
+    "include/spmv_simd.h": "d4b0353a0e00503d7364dc98eb05833bd86da267aae38c36467fb59ebbb0f3f5",
+    "src/spmv_simd.c": "8f1aef9507dbfd07d074bc6a7aa1c16feff7abd579b8117a919eef4575988b4d",
+    "test/test_simd.c": "fbe01ed5beba28c56b630f5b2316eff7f4cb64cd761900f2a889b2b499ab24cf",
+    "scripts/run_simd.py": "fcd1a8109d270906dfc261c3227207e57af7e8a36b0121a32d348555c38f6749",
+    "src/roof_bench.c": "3c124c18d73aabe9afb2ba7964fea2f743c964d6f8dd6b032d13a665c9e87dbd",
+    "scripts/run_final.py": "6d8016192b7a91cd71031edca3c78a4a49570440f65b7e10aa3c7d4d672bbda1"
+  },
+  "cpu_order": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    0
+  ],
+  "openmp_threads": 8,
+  "cases": [
+    [
+      4096,
+      4,
+      "uniform"
+    ],
+    [
+      4096,
+      16,
+      "uniform"
+    ],
+    [
+      4096,
+      64,
+      "uniform"
+    ],
+    [
+      65536,
+      4,
+      "uniform"
+    ],
+    [
+      65536,
+      16,
+      "uniform"
+    ],
+    [
+      65536,
+      64,
+      "uniform"
+    ],
+    [
+      262144,
+      4,
+      "uniform"
+    ],
+    [
+      262144,
+      16,
+      "uniform"
+    ],
+    [
+      262144,
+      64,
+      "uniform"
+    ],
+    [
+      1048576,
+      4,
+      "uniform"
+    ],
+    [
+      1048576,
+      16,
+      "uniform"
+    ],
+    [
+      1048576,
+      64,
+      "uniform"
+    ],
+    [
+      65536,
+      16,
+      "clustered"
+    ],
+    [
+      65536,
+      16,
+      "shuffled"
+    ],
+    [
+      262144,
+      16,
+      "clustered"
+    ],
+    [
+      262144,
+      16,
+      "shuffled"
+    ]
+  ],
+  "rounds": 3,
+  "dynamic_chunk": 128,
+  "avx2_available": true,
+  "runtime": {
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_PROC_BIND": "FALSE",
+    "OMP_THREAD_LIMIT": null,
+    "OMP_WAIT_POLICY": null,
+    "GOMP_SPINCOUNT": null
+  },
+  "calibration": {
+    "warmup": 3,
+    "samples": 9,
+    "triad_elements": 33554432,
+    "compute_iterations": 8388608,
+    "compute_chains": 12,
+    "lanes": 8,
+    "fma": false
+  },
+  "bandwidth_model": "CSR once + x once + y once (logical bytes, not DRAM counters)",
+  "roof_model": "min(median FP32 compute, median triad GB/s * 2*nnz/model_bytes)",
+  "finished_at": "2026-12-31T15:48:51+08:00"
+}
